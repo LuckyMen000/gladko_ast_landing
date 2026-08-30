@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f2e2e0" />
+  <meta name="description" content="GLADKO Astana - короткий лендинг под одну акцию. Выберите филиал и сразу запишитесь через WhatsApp." />
+  <title>GLADKO Astana - акция 18 000 ₸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="short-page" data-promo="18 000 ₸">
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="GLADKO Astana - на главную">
+        <img class="brand__logo" src="assets/logo-gladko.png" alt="Логотип GLADKO" />
+        <span class="brand__text">
+          <strong>GLADKO</strong>
+          <small>laser beauty room · Astana</small>
+        </span>
+      </a>
+
+      <a class="btn btn--dark btn--small" href="#quick-form">Записаться</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__offer-card">
+            <span class="hero__offer-pill">Для новых клиентов</span>
+            <strong>18 000 ₸</strong>
+            <small>акция на первый визит</small>
+          </div>
+          <h1>Одна акция. <span>Один экран.</span> Сразу запись.</h1>
+          <p class="hero__lead">Оставьте имя, телефон и выберите удобный филиал - мы сразу откроем WhatsApp с уже готовым сообщением для администратора.</p>
+
+          <ul class="hero__bullets">
+            <li>Быстрый захват заявки без лишних экранов</li>
+            <li>Красивый выбор филиала прямо в форме</li>
+            <li>После заполнения сразу переход в WhatsApp</li>
+          </ul>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#quick-form">Забрать акцию</a>
+            <a class="btn btn--ghost js-wa" data-message="Здравствуйте! Хочу узнать подробности по акции 18 000 ₸ в GLADKO Astana." href="#">Задать вопрос</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay">
+          <div class="hero__photo-main card-shadow">
+            <img src="assets/hero-main.jpg" alt="Лазерная эпиляция в GLADKO Astana" />
+          </div>
+          <div class="hero__photo-side card-shadow">
+            <img src="assets/underarm-redglasses.jpg" alt="Клиентка GLADKO Astana" />
+          </div>
+          <div class="hero__badge hero__badge--price">
+            <small>Акция</small>
+            <b>18 000 ₸</b>
+          </div>
+          <div class="hero__badge hero__badge--fast">
+            <small>Запись</small>
+            <b>за 1 минуту</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick section section--soft" id="quick-form">
+      <div class="container quick__box reveal">
+        <div class="quick__copy">
+          <h2>Акция 18 000 ₸ - выберите филиал и запишитесь</h2>
+          <p>Никаких длинных сценариев. Только короткая форма, выбор адреса и готовое сообщение в WhatsApp.</p>
+
+          <div class="quick__mini card-shadow">
+            <img src="assets/glasses-white.jpg" alt="Процедура в GLADKO" />
+          </div>
+        </div>
+
+        <div class="quick__form-wrap">
+          <form class="lead-form" id="leadForm" novalidate>
+            <input type="hidden" name="promo" value="18 000 ₸" />
+
+            <label>
+              Ваше имя
+              <input type="text" name="name" placeholder="Например, Алия" autocomplete="name" required />
+            </label>
+
+            <label>
+              Телефон
+              <input type="tel" name="phone" placeholder="+7 700 000 00 00" autocomplete="tel" required />
+            </label>
+
+            <div class="select-field">
+              <span class="select-field__label">Филиал</span>
+              <div class="smart-select" id="branchSelect">
+                <input type="hidden" name="branch" id="branchInput" required />
+                <button class="smart-select__trigger" type="button" id="branchTrigger" aria-expanded="false" aria-controls="branchPanel">
+                  <span id="branchValue">Выберите удобный филиал</span>
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+
+                <div class="smart-select__panel" id="branchPanel" hidden>
+                  <div class="smart-select__search-wrap">
+                    <input class="smart-select__search" type="text" id="branchSearch" placeholder="Найти адрес" autocomplete="off" />
+                  </div>
+                  <div class="smart-select__options" id="branchOptions"></div>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn--primary btn--wide" type="submit"><span class="btn__label">Записаться</span></button>
+            <small>После нажатия откроется WhatsApp с готовым текстом: имя, телефон, акция и выбранный филиал.</small>
+          </form>
+
+          <div class="lead-success" id="leadSuccess" hidden aria-live="polite">
+            <span class="lead-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+                <path fill="currentColor" d="M19.05 4.94A9.8 9.8 0 0 0 12.02 2c-5.41 0-9.82 4.4-9.82 9.82 0 1.73.46 3.42 1.32 4.91L2 22l5.44-1.43a9.78 9.78 0 0 0 4.58 1.16h.01c5.41 0 9.82-4.4 9.82-9.82 0-2.63-1.03-5.1-2.8-6.97Zm-7.03 15.13h-.01a8.08 8.08 0 0 1-4.12-1.13l-.29-.17-3.23.85.87-3.15-.19-.32a8.1 8.1 0 0 1-1.23-4.31c0-4.49 3.66-8.15 8.16-8.15 2.17 0 4.22.84 5.75 2.39a8.08 8.08 0 0 1 2.39 5.76c0 4.49-3.66 8.14-8.1 8.23Zm4.47-6.1c-.24-.12-1.39-.68-1.61-.75-.21-.08-.36-.12-.51.12-.15.24-.58.75-.71.91-.13.15-.26.17-.49.06-.22-.12-.95-.35-1.8-1.12-.67-.6-1.11-1.33-1.25-1.55-.13-.23-.01-.35.1-.47.1-.1.22-.25.33-.37.11-.13.15-.22.23-.37.08-.15.04-.28-.02-.4-.06-.11-.51-1.24-.7-1.7-.18-.43-.37-.37-.51-.38h-.43c-.15 0-.4.06-.6.28-.21.23-.8.78-.8 1.91 0 1.12.82 2.21.94 2.37.11.15 1.6 2.46 3.93 3.45.55.24.98.38 1.31.49.55.18 1.05.15 1.45.09.45-.07 1.39-.56 1.58-1.11.2-.55.2-1.02.14-1.11-.06-.09-.22-.15-.46-.27Z"/>
+              </svg>
+            </span>
+            <div class="lead-success__copy">
+              <div class="eyebrow">Готово</div>
+              <h3>Спасибо, заявка собрана</h3>
+              <p>Сейчас откроем WhatsApp. Все данные уже вставлены - останется только нажать «Отправить».</p>
+              <div class="lead-success__summary" id="leadSummary"></div>
+            </div>
+            <a class="btn btn--whatsapp btn--wide" id="leadWhatsappLink" href="#">Открыть WhatsApp</a>
+            <button class="lead-success__back" id="leadBack" type="button">Изменить данные</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="brand brand--footer" href="#top">
+          <img class="brand__logo" src="assets/logo-gladko.png" alt="GLADKO" />
+          <span class="brand__text">
+            <strong>GLADKO</strong>
+            <small>laser beauty room · Astana</small>
+          </span>
+        </a>
+        <p>Лазерная эпиляция и beauty-услуги в Астане.</p>
+      </div>
+      <div class="footer__note">Информация на странице не является публичной офертой. Актуальные условия акции и свободное время уточняйте у администратора.</div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta"><a class="btn btn--primary" href="#quick-form">Забрать акцию</a></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
